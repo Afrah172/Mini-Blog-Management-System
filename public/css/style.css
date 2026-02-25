@@ -1,0 +1,177 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8fafc;
+}
+
+
+.admin-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+.sidebar {
+    width: 240px;
+    background: linear-gradient(180deg, #1d7565, #176f5f);
+    color: #fff;
+    padding: 30px 20px;
+}
+
+.logo {
+    margin-bottom: 40px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.sidebar ul {
+    list-style: none;
+}
+
+.sidebar ul li {
+    margin-bottom: 15px;
+}
+
+.sidebar ul li a {
+    color: #cbd5e1;
+    text-decoration: none;
+    display: block;
+    padding: 10px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+}
+
+
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    background: #fff;
+    padding: 20px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: center;
+}
+
+.content-area {
+    padding: 30px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+.card h2{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    color: #fff;
+}
+
+.btn-danger {
+    background: #dc2626;
+    color: #fff;
+}
+
+.btn-secondary {
+    background: #64748b;
+    color: #fff;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.table th, .table td {
+    padding: 12px;
+    text-align: left;
+}
+
+.table th {
+    background: #f1f5f9;
+}
+
+.table tr {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.table tr:hover {
+    background: #f9fafb;
+}
+
+
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+.form-control {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+.form-title{
+    text-align: center;
+    font-weight: bold;
+}
+
+.alert-success {
+    background: #dcfce7;
+    color: #166534;
+    padding: 10px;
+    border-left: 5px solid #16a34a;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+
+.error {
+    color: #dc2626;
+    font-size: 13px;
+}
